@@ -1,6 +1,6 @@
 # Photographs
 
-Seven photographs: six free photographs from Pexels and one hero photograph
+Six photographs: five free photographs from Pexels and one hero photograph
 that is the project owner's own work (see the hero row). All are downloaded into the project (never
 hot-linked), cropped for their one use and exported as AVIF + WebP at three
 widths by the Quiet Nordic photo pipeline. **This
@@ -27,7 +27,7 @@ profiles have no portraits (initials only).
 | The studio, second detail — massage oils and a wooden hand tool (`studio.detailTwo`) | `studio-oils-{400,640,960}` | https://www.pexels.com/photo/brown-bottles-on-the-table-6628474/ | KoolShooters | Pexels License |
 | Therapists — hands warming oil above a resting guest, labelled "Sample photo" (`team.photo`) | `sample-hands-{480,800,1200}` | https://www.pexels.com/photo/a-woman-having-a-massage-6628640/ | KoolShooters | Pexels License |
 
-Licences of the six Pexels photos were checked on each photo's page on 7
+Licences of the five Pexels photos were checked on each photo's page on 7
 November 2026 (each page reads "Free to use"; licence: Pexels). The hero photo is
 the project owner's own; they hold its rights (and are responsible for the
 consent of the people shown). The Pexels License does not require

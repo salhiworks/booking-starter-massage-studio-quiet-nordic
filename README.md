@@ -13,7 +13,7 @@ a fictional massage & wellness studio in Vancouver, BC:
 The look — *Quiet Nordic · Linen & Daylight*: soft ivory, warm stone and quiet sage with one deep forest green, a light Newsreader serif (with italic accents) over Albert Sans, daylight photography of linen, wood and hands at work, thin rules and slow motion.
 
 Booking runs on [`@profitstudio/booking-engine`](https://www.npmjs.com/package/@profitstudio/booking-engine)
-**2.0.0-beta.3** (pinned) with your own Supabase project and Resend for email.
+**2.0.0-beta.4** (pinned) with your own Supabase project and Resend for email.
 
 ## 1. Try it (no accounts needed)
 

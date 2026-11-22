@@ -5,7 +5,7 @@ not: each keeps its own terms.
 
 ## Photographs — Pexels License
 
-Six Pexels photographs, plus one hero photograph that is the project owner's
+Five Pexels photographs, plus one hero photograph that is the project owner's
 own work (below), downloaded into the project (never hot-linked), then cropped and
 graded for their frames. Only the processed frames are in this repository.
 They are sample imagery: nobody shown works at the (fictional) studio. Full
@@ -37,7 +37,7 @@ these with photos of your own studio** — nobody shown works at your studio.
 
 | Package | Licence | Notes |
 |---|---|---|
-| `@profitstudio/booking-engine` 2.0.0-beta.3 | MIT | The booking engine and the packaged dashboard |
+| `@profitstudio/booking-engine` 2.0.0-beta.4 | MIT | The booking engine and the packaged dashboard |
 | `react`, `react-dom` | MIT | |
 | `@fontsource-variable/newsreader`, `@fontsource-variable/albert-sans` | OFL-1.1 | Typefaces |
 

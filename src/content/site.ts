@@ -29,7 +29,7 @@ export const siteContent = defineSiteContent({
           label: 'Name mark',
           help: 'The short name at the top and bottom of the page when no logo is set.',
           default: 'Quiet Room',
-          maxLength: 32,
+          maxLength: 40,
           required: true,
         },
         {
